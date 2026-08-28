@@ -1,0 +1,14 @@
+{
+  "evidence_id": "EVID-4ECD5C0BB628",
+  "transaction_id": "TX-EVID-TEST-001",
+  "agent_id": "PROCUREMENT-001",
+  "intent_id": "INTENT-001",
+  "filename": "test_invoice.png",
+  "file_type": "PNG",
+  "file_size_bytes": 5109,
+  "sha256": "4ecd5c0bb6285d645a75e20824ee12a53119d88b14a697c209cd1ce952dbd646",
+  "original_path": "C:\\vit\\data\\evidence\\original\\TX-EVID-TEST-001\\test_invoice.png",
+  "derived_dir": "C:\\vit\\data\\evidence\\derived\\TX-EVID-TEST-001",
+  "timestamp": "2026-08-28T15:31:33.912543Z",
+  "metadata": {}
+}

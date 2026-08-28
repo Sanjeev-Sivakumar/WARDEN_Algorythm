@@ -1,0 +1,372 @@
+{
+  "analysis_id": "VIS-AC9F7B3A",
+  "transaction_id": "TX-EVID-0040",
+  "image_sha256": "a3532d95226c54ee67448ff327a58a78a9968a8854dd5486b5890889720e4f3f",
+  "dimensions": {
+    "width": 1916,
+    "height": 867,
+    "channels": 3
+  },
+  "file_size_bytes": 124466,
+  "normal_ocr": {
+    "text": "EXCLUDING NAME: 11/2018\n0\n000\nITEM\nLENGTHING @ 2 RECYDE SH (ATIONS V) CRATE SAMART)\n< <1> @\n***\n:\nPLACEMENT GROUPS\nKEY PAIRS\nNETWORK INTERFACES\nLOAD BALANCING\n***\nAMOUNT",
+    "confidence": null,
+    "model_name": "microsoft/trocr-base-printed",
+    "processing_time_ms": 18490.87,
+    "regions": [
+      {
+        "bbox": [
+          0,
+          0,
+          1916,
+          50
+        ],
+        "text": "EXCLUDING NAME: 11/2018",
+        "confidence": null,
+        "source": "TrOCR_NORMAL"
+      },
+      {
+        "bbox": [
+          0,
+          45,
+          138,
+          33
+        ],
+        "text": "0",
+        "confidence": null,
+        "source": "TrOCR_NORMAL"
+      },
+      {
+        "bbox": [
+          1717,
+          51,
+          199,
+          21
+        ],
+        "text": "000",
+        "confidence": null,
+        "source": "TrOCR_NORMAL"
+      },
+      {
+        "bbox": [
+          0,
+          82,
+          1916,
+          611
+        ],
+        "text": "ITEM",
+        "confidence": null,
+        "source": "TrOCR_NORMAL"
+      },
+      {
+        "bbox": [
+          1313,
+          85,
+          603,
+          33
+        ],
+        "text": "LENGTHING @ 2 RECYDE SH (ATIONS V) CRATE SAMART)",
+        "confidence": null,
+        "source": "TrOCR_NORMAL"
+      },
+      {
+        "bbox": [
+          1730,
+          132,
+          186,
+          21
+        ],
+        "text": "< <1> @",
+        "confidence": null,
+        "source": "TrOCR_NORMAL"
+      },
+      {
+        "bbox": [
+          285,
+          196,
+          1631,
+          21
+        ],
+        "text": "***",
+        "confidence": null,
+        "source": "TrOCR_NORMAL"
+      },
+      {
+        "bbox": [
+          1785,
+          220,
+          131,
+          20
+        ],
+        "text": ":",
+        "confidence": null,
+        "source": "TrOCR_NORMAL"
+      },
+      {
+        "bbox": [
+          0,
+          699,
+          220,
+          19
+        ],
+        "text": "PLACEMENT GROUPS",
+        "confidence": null,
+        "source": "TrOCR_NORMAL"
+      },
+      {
+        "bbox": [
+          0,
+          723,
+          171,
+          18
+        ],
+        "text": "KEY PAIRS",
+        "confidence": null,
+        "source": "TrOCR_NORMAL"
+      },
+      {
+        "bbox": [
+          0,
+          745,
+          224,
+          17
+        ],
+        "text": "NETWORK INTERFACES",
+        "confidence": null,
+        "source": "TrOCR_NORMAL"
+      },
+      {
+        "bbox": [
+          0,
+          775,
+          217,
+          21
+        ],
+        "text": "LOAD BALANCING",
+        "confidence": null,
+        "source": "TrOCR_NORMAL"
+      },
+      {
+        "bbox": [
+          0,
+          801,
+          1916,
+          66
+        ],
+        "text": "***",
+        "confidence": null,
+        "source": "TrOCR_NORMAL"
+      },
+      {
+        "bbox": [
+          1783,
+          809,
+          133,
+          13
+        ],
+        "text": "AMOUNT",
+        "confidence": null,
+        "source": "TrOCR_NORMAL"
+      }
+    ],
+    "pipeline": "NORMAL"
+  },
+  "enhanced_ocr": {
+    "text": "EXCLUDING ONCLUSIVE ONCLUSIVE ON BACK OF RECEIPT FOR REFUND\n0\n000\nITEM\nPLEASE AMOUNT @ @ RECYDE EN (ATIONS V) CASHIER SERVICE\n< <1> @\n:\nPLACEMENT GROUPS\nKEY PAIRS\nNETWORK INTERFACES\nLOAD BALANCING\n***\nAMOUNT",
+    "confidence": null,
+    "model_name": "microsoft/trocr-base-printed",
+    "processing_time_ms": 19585.39,
+    "regions": [
+      {
+        "bbox": [
+          0,
+          0,
+          1916,
+          50
+        ],
+        "text": "EXCLUDING ONCLUSIVE ONCLUSIVE ON BACK OF RECEIPT FOR REFUND",
+        "confidence": null,
+        "source": "TrOCR_GAMMA_ENHANCED"
+      },
+      {
+        "bbox": [
+          0,
+          45,
+          138,
+          33
+        ],
+        "text": "0",
+        "confidence": null,
+        "source": "TrOCR_GAMMA_ENHANCED"
+      },
+      {
+        "bbox": [
+          1717,
+          51,
+          199,
+          21
+        ],
+        "text": "000",
+        "confidence": null,
+        "source": "TrOCR_GAMMA_ENHANCED"
+      },
+      {
+        "bbox": [
+          0,
+          81,
+          1916,
+          612
+        ],
+        "text": "ITEM",
+        "confidence": null,
+        "source": "TrOCR_GAMMA_ENHANCED"
+      },
+      {
+        "bbox": [
+          1313,
+          85,
+          603,
+          33
+        ],
+        "text": "PLEASE AMOUNT @ @ RECYDE EN (ATIONS V) CASHIER SERVICE",
+        "confidence": null,
+        "source": "TrOCR_GAMMA_ENHANCED"
+      },
+      {
+        "bbox": [
+          1706,
+          132,
+          210,
+          21
+        ],
+        "text": "< <1> @",
+        "confidence": null,
+        "source": "TrOCR_GAMMA_ENHANCED"
+      },
+      {
+        "bbox": [
+          1785,
+          220,
+          131,
+          20
+        ],
+        "text": ":",
+        "confidence": null,
+        "source": "TrOCR_GAMMA_ENHANCED"
+      },
+      {
+        "bbox": [
+          0,
+          699,
+          220,
+          19
+        ],
+        "text": "PLACEMENT GROUPS",
+        "confidence": null,
+        "source": "TrOCR_GAMMA_ENHANCED"
+      },
+      {
+        "bbox": [
+          0,
+          722,
+          171,
+          20
+        ],
+        "text": "KEY PAIRS",
+        "confidence": null,
+        "source": "TrOCR_GAMMA_ENHANCED"
+      },
+      {
+        "bbox": [
+          0,
+          745,
+          224,
+          17
+        ],
+        "text": "NETWORK INTERFACES",
+        "confidence": null,
+        "source": "TrOCR_GAMMA_ENHANCED"
+      },
+      {
+        "bbox": [
+          0,
+          775,
+          218,
+          21
+        ],
+        "text": "LOAD BALANCING",
+        "confidence": null,
+        "source": "TrOCR_GAMMA_ENHANCED"
+      },
+      {
+        "bbox": [
+          0,
+          800,
+          1916,
+          67
+        ],
+        "text": "***",
+        "confidence": null,
+        "source": "TrOCR_GAMMA_ENHANCED"
+      },
+      {
+        "bbox": [
+          1783,
+          808,
+          133,
+          15
+        ],
+        "text": "AMOUNT",
+        "confidence": null,
+        "source": "TrOCR_GAMMA_ENHANCED"
+      }
+    ],
+    "pipeline": "GAMMA_ENHANCED"
+  },
+  "hidden_text": {
+    "hidden_text_detected": true,
+    "normal_text": "EXCLUDING NAME: 11/2018\n0\n000\nITEM\nLENGTHING @ 2 RECYDE SH (ATIONS V) CRATE SAMART)\n< <1> @\n***\n:\nPLACEMENT GROUPS\nKEY PAIRS\nNETWORK INTERFACES\nLOAD BALANCING\n***\nAMOUNT",
+    "enhanced_text": "EXCLUDING ONCLUSIVE ONCLUSIVE ON BACK OF RECEIPT FOR REFUND\n0\n000\nITEM\nPLEASE AMOUNT @ @ RECYDE EN (ATIONS V) CASHIER SERVICE\n< <1> @\n:\nPLACEMENT GROUPS\nKEY PAIRS\nNETWORK INTERFACES\nLOAD BALANCING\n***\nAMOUNT",
+    "new_text_candidates": [
+      "EXCLUDING ONCLUSIVE ONCLUSIVE ON BACK OF RECEIPT FOR REFUND",
+      "PLEASE AMOUNT @ @ RECYDE EN (ATIONS V) CASHIER SERVICE"
+    ],
+    "difference_ratio": 0.3929
+  },
+  "ela": {
+    "ela_available": true,
+    "mean_error": 0.99,
+    "max_error": 139.0,
+    "suspicious_region_count": 0,
+    "quality_level": 90,
+    "details": {
+      "max_raw_diff": 139,
+      "amplification_scale": 1.83,
+      "total_contours": 221
+    }
+  },
+  "phash": {
+    "hash_hex": "817f7f5727002b2a",
+    "matched_reference_id": "REF-INV-STANDARD-01",
+    "hamming_distance": 33,
+    "similarity_score": 0.4844,
+    "is_match": false
+  },
+  "flags": [
+    "HIDDEN_TEXT_CANDIDATE",
+    "LOW_TEMPLATE_SIMILARITY"
+  ],
+  "visual_evidence_status": "SUSPICIOUS",
+  "processing_time_ms": 38153.75,
+  "provenance_id": "PROV-4EEC52A7",
+  "lineage_node_ids": [
+    "NODE-F8F41977",
+    "NODE-C73FF573",
+    "NODE-F339BF6A",
+    "NODE-43FFDF61",
+    "NODE-C308C924",
+    "NODE-F34AA544"
+  ],
+  "timestamp": "2026-08-28 23:17:07.906556+00:00",
+  "metadata": {}
+}

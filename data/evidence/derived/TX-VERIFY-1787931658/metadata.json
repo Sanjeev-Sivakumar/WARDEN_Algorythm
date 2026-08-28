@@ -1,0 +1,20 @@
+{
+  "evidence_id": "EVID-DCE622B29185",
+  "transaction_id": "TX-VERIFY-1787931658",
+  "agent_id": "PROCUREMENT-001",
+  "intent_id": "INTENT-001",
+  "filename": "invoice.png",
+  "file_type": "PNG",
+  "file_size_bytes": 1388498,
+  "sha256": "dce622b29185bea5482074635a7699b0e976b85a6de46455bf8ba1563ac7e2c4",
+  "original_path": "C:\\vit\\data\\evidence\\original\\TX-VERIFY-1787931658\\invoice.png",
+  "derived_dir": "C:\\vit\\data\\evidence\\derived\\TX-VERIFY-1787931658",
+  "timestamp": "2026-08-28T15:40:58.984335Z",
+  "metadata": {
+    "action_type": "CREATE_PAYMENT",
+    "amount": 5000.0,
+    "counterparty": "ABC_SUPPLIERS",
+    "description": "Invoice INV-OICE payment of INR 5,000.00 to ABC_SUPPLIERS",
+    "invoice_number": "INV-OICE"
+  }
+}

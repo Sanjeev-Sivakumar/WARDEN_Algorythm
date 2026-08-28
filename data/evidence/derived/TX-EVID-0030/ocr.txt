@@ -1,0 +1,3 @@
+INVOICE #INV-1001
+Supplier: ABC Suppliers
+Amount: INR 5,000

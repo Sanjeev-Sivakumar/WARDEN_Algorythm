@@ -1,0 +1,4 @@
+{
+  "status": "VISUAL_ANALYSIS_UNAVAILABLE",
+  "error": "VisualFirewallService.analyze_image() got an unexpected keyword argument 'image_path_or_bytes'"
+}

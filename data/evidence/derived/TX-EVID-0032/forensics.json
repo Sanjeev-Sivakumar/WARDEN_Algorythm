@@ -1,0 +1,93 @@
+{
+  "analysis_id": "VIS-CE47E2BE",
+  "transaction_id": "TX-EVID-0032",
+  "image_sha256": "dce622b29185bea5482074635a7699b0e976b85a6de46455bf8ba1563ac7e2c4",
+  "dimensions": {
+    "width": 1402,
+    "height": 1122,
+    "channels": 3
+  },
+  "file_size_bytes": 1388498,
+  "normal_ocr": {
+    "text": "ITEM",
+    "confidence": null,
+    "model_name": "microsoft/trocr-base-printed",
+    "processing_time_ms": 10769.31,
+    "regions": [
+      {
+        "bbox": [
+          0,
+          9,
+          1402,
+          1103
+        ],
+        "text": "ITEM",
+        "confidence": null,
+        "source": "TrOCR_NORMAL"
+      }
+    ],
+    "pipeline": "NORMAL"
+  },
+  "enhanced_ocr": {
+    "text": "***",
+    "confidence": null,
+    "model_name": "microsoft/trocr-base-printed",
+    "processing_time_ms": 1172.35,
+    "regions": [
+      {
+        "bbox": [
+          0,
+          9,
+          1402,
+          1104
+        ],
+        "text": "***",
+        "confidence": null,
+        "source": "TrOCR_GAMMA_ENHANCED"
+      }
+    ],
+    "pipeline": "GAMMA_ENHANCED"
+  },
+  "hidden_text": {
+    "hidden_text_detected": false,
+    "normal_text": "ITEM",
+    "enhanced_text": "***",
+    "new_text_candidates": [],
+    "difference_ratio": 0.0
+  },
+  "ela": {
+    "ela_available": true,
+    "mean_error": 0.99,
+    "max_error": 45.0,
+    "suspicious_region_count": 0,
+    "quality_level": 90,
+    "details": {
+      "max_raw_diff": 45,
+      "amplification_scale": 5.67,
+      "total_contours": 110
+    }
+  },
+  "phash": {
+    "hash_hex": "af70b0753e09c98b",
+    "matched_reference_id": "REF-INV-STANDARD-01",
+    "hamming_distance": 29,
+    "similarity_score": 0.5469,
+    "is_match": false
+  },
+  "flags": [
+    "LOW_TEMPLATE_SIMILARITY"
+  ],
+  "visual_evidence_status": "REVIEW",
+  "processing_time_ms": 12098.64,
+  "provenance_id": "PROV-CF28BE98",
+  "lineage_node_ids": [
+    "NODE-9AB2437C",
+    "NODE-E2A492F1",
+    "NODE-E38D09DE",
+    "NODE-1A7814AB",
+    "NODE-752A81DF",
+    "NODE-4CCECBD4"
+  ],
+  "timestamp": "2026-08-28 16:14:52.231907+00:00",
+  "metadata": {}
+}
